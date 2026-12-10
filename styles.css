@@ -1,0 +1,79 @@
+/* Identidade Visual PULSEPAY: Dark Mode + Glassmorphism + Neon Ciano/Magenta */
+
+:root {
+  --neon-cyan: #22d3ee;
+  --neon-pink: #e879f9;
+  --glass-bg: rgba(15, 23, 42, 0.72);
+  --glass-border: rgba(34, 211, 238, 0.18);
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-image:
+    radial-gradient(circle at 15% 15%, rgba(34, 211, 238, 0.08), transparent 35%),
+    radial-gradient(circle at 85% 25%, rgba(232, 121, 249, 0.08), transparent 35%);
+}
+
+.font-brand {
+  font-family: 'Orbitron', sans-serif;
+}
+
+/* Efeito Glassmorphism para cabeçalho e cards */
+.glass-header {
+  background: rgba(2, 6, 23, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+/* Detalhe decorativo de brilho no card de saldo */
+.glow-orb {
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 180px;
+  height: 180px;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(34, 211, 238, 0.25), transparent 70%);
+  pointer-events: none;
+}
+
+/* Botão principal com gradiente neon */
+.btn-neon-primary {
+  background: linear-gradient(135deg, var(--neon-cyan), #38bdf8);
+  box-shadow: 0 0 18px rgba(34, 211, 238, 0.35);
+}
+
+.btn-neon-primary:hover {
+  filter: brightness(1.1);
+  box-shadow: 0 0 26px rgba(34, 211, 238, 0.55);
+}
+
+.shadow-neon-cyan {
+  box-shadow: 0 0 20px rgba(34, 211, 238, 0.25);
+}
+
+/* Foco nos inputs do formulário */
+.input-neon:focus {
+  border-color: var(--neon-cyan);
+  box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.18);
+}
+
+/* Badges padronizadas da tabela de extrato */
+.badge-debito {
+  background-color: rgba(232, 121, 249, 0.14);
+  color: #f0abfc;
+  border: 1px solid rgba(232, 121, 249, 0.3);
+}
+
+.badge-credito {
+  background-color: rgba(16, 185, 129, 0.14);
+  color: #6ee7b7;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
